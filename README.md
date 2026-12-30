@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # DeFi Liquidity Pool Optimizer
 
 Data Structure and Algorithm project, University of Mianwali.
@@ -130,3 +131,6 @@ Java only shows data and reads clicks. The C++ side owns all data structures and
 ## Future work
 
 Arbitrage detection with Bellman-Ford, impermanent-loss estimation in the score, fetching real API data in Java, and support for concentrated-liquidity pools.
+=======
+# DeFi-liquidity-pool-optimizer
+>>>>>>> 1cc83dab92948a7d4f00c37f6e8232590af56015
