@@ -1,0 +1,13 @@
+# compiled files
+build/
+*.exe
+*.dll
+*.so
+*.dylib
+*.o
+*.class
+# editors
+.vscode/
+.idea/
+*.swp
+.DS_Store
