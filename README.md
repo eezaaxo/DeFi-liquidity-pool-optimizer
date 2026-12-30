@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # DeFi Liquidity Pool Optimizer
 
 Data Structure and Algorithm project, University of Mianwali.
